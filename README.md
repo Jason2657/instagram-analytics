@@ -2,6 +2,8 @@
 
 A lightweight, functional Instagram analytics web app that allows users to upload CSV data and visualize engagement metrics through interactive charts and summary statistics.
 
+![Dashboard Screenshot](Screenshot%202026-02-04%20at%2018.54.24.png)
+
 ## Task Description
 
 Build a scrappy but functional Instagram analytics dashboard in minimal time. The app accepts CSV exports of Instagram post data and helps brands answer two key questions:
